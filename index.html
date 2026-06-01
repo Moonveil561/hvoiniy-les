@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Хвойный лес</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+ 
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">Хвойный лес</a>
+    <ul class="nav-links">
+      <li><a href="#about">О нас</a></li>
+      <li><a href="#menu">Меню</a></li>
+      <li><a href="#atmosphere">Атмосфера</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+  </nav>
+ 
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-noise"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Кофейня · Основана в 2021</p>
+      <h1 class="hero-title">Хвойный<br><em>лес</em></h1>
+      <p class="hero-sub">Кофе, шоколад и комфорт среди хвои и дождя</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn-primary">Смотреть меню</a>
+        <a href="#about" class="btn-outline">О нас</a>
+      </div>
+    </div>
+    <div class="hero-deco">
+      <div class="deco-circle c1"></div>
+      <div class="deco-circle c2"></div>
+      <div class="deco-lines"></div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>прокрутить</span>
+    </div>
+  </section>
+ 
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-visual">
+      <div class="about-img-mock">
+        <div class="mock-inner">
+          <svg viewBox="0 0 200 260" width="130" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="100" cy="180" rx="55" ry="12" fill="rgba(92,51,23,0.3)"/>
+            <rect x="85" y="160" width="30" height="30" rx="4" fill="#3B2010"/>
+            <ellipse cx="100" cy="158" rx="42" ry="10" fill="#2C1A0E" stroke="#5C3317" stroke-width="1.5"/>
+            <ellipse cx="100" cy="148" rx="38" ry="36" fill="#1C0E06" stroke="#5C3317" stroke-width="1.5"/>
+            <ellipse cx="100" cy="148" rx="30" ry="28" fill="#2C1A0E"/>
+            <ellipse cx="100" cy="148" rx="22" ry="20" fill="#3B1F0A"/>
+            <ellipse cx="100" cy="148" rx="14" ry="13" fill="#5C2E0A" opacity="0.8"/>
+            <path d="M130 148 Q145 130 140 115" stroke="#5C3317" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M140 115 Q150 105 145 95" stroke="#5C3317" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.6"/>
+          </svg>
+        </div>
+        <div class="mock-tag">С 2021 года</div>
+      </div>
+      <div class="about-accent-frame"></div>
+    </div>
+    <div class="about-text">
+      <span class="section-tag">— О кофейне</span>
+      <h2 class="section-title">Место где<br>время <em>замедляется</em></h2>
+      <p class="about-body">Хвойный лес — это небольшая уютная кофейня в самом сердце города. Мы варим кофе из зёрен, обжаренных вручную, и готовим выпечку каждое утро.</p>
+      <p class="about-body">Вкусный перекус во время прогулки или во время работы — мы создали пространство, где можно побыть наедине с собой или встретиться с друзьями.</p>
+      <div class="about-features">
+        <div class="feature">
+          <div class="feature-num">100%</div>
+          <div class="feature-label">Ручная обжарка</div>
+        </div>
+        <div class="feature">
+          <div class="feature-num">5+</div>
+          <div class="feature-label">Лет в городе</div>
+        </div>
+        <div class="feature">
+          <div class="feature-num">∞</div>
+          <div class="feature-label">Чашек тепла</div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- MENU -->
+  <section id="menu">
+    <div class="menu-header reveal">
+      <span class="section-tag">— Меню</span>
+      <h2 class="section-title">Что вас <em>согреет</em></h2>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-category reveal">
+        <div class="category-icon">☕</div>
+        <h3 class="category-title">Кофе</h3>
+        <ul class="menu-list">
+          <li><span>Эспрессо</span><span class="price">150 ₽</span></li>
+          <li><span>Капучино</span><span class="price">220 ₽</span></li>
+          <li><span>Латте</span><span class="price">240 ₽</span></li>
+          <li><span>Флэт уайт</span><span class="price">230 ₽</span></li>
+        </ul>
+      </div>
+      <div class="menu-category reveal">
+        <div class="category-icon">🍵</div>
+        <h3 class="category-title">Альтернатива</h3>
+        <ul class="menu-list">
+          <li><span>Матча латте</span><span class="price">280 ₽</span></li>
+          <li><span>Какао</span><span class="price">260 ₽</span></li>
+          <li><span>Чай хвойный</span><span class="price">200 ₽</span></li>
+        </ul>
+      </div>
+      <div class="menu-category reveal">
+        <div class="category-icon">🥐</div>
+        <h3 class="category-title">Еда</h3>
+        <ul class="menu-list">
+          <li><span>Круассан</span><span class="price">180 ₽</span></li>
+          <li><span>Брауни</span><span class="price">220 ₽</span></li>
+          <li><span>Морковный торт</span><span class="price">280 ₽</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ATMOSPHERE -->
+  <section id="atmosphere">
+    <div class="atmosphere-inner reveal">
+      <span class="section-tag">— Атмосфера</span>
+      <h2 class="section-title">Уютное место среди<br>хвои, дождя и <em>аромата кофе</em></h2>
+      <p class="atm-body">Деревянные столы, мягкий свет, звук дождя за окном и запах свежемолотого кофе. Здесь хочется остаться надолго.</p>
+    </div>
+    <div class="atm-grid reveal">
+      <div class="atm-card ac1">
+        <div class="atm-card-inner">
+          <div class="atm-deco-circle"></div>
+          <span class="atm-label">Тепло</span>
+        </div>
+      </div>
+      <div class="atm-card ac2">
+        <div class="atm-card-inner">
+          <div class="atm-deco-circle"></div>
+          <span class="atm-label">Тишина</span>
+        </div>
+      </div>
+      <div class="atm-card ac3">
+        <div class="atm-card-inner">
+          <div class="atm-deco-circle"></div>
+          <span class="atm-label">Природа</span>
+        </div>
+      </div>
+      <div class="atm-card ac4">
+        <div class="atm-card-inner">
+          <div class="atm-deco-circle"></div>
+          <span class="atm-label">Уют</span>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- CONTACTS -->
+  <section id="contacts">
+    <div class="contacts-inner reveal">
+      <span class="section-tag">— Контакты</span>
+      <h2 class="section-title">Найдите <em>нас</em></h2>
+      <div class="contacts-list">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Адрес</div>
+            <div class="contact-value">Ул. Бакунина 76</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Телефон</div>
+            <div class="contact-value">+7 (XXX) XXX-XX-XX</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <div class="contact-label">Часы работы</div>
+            <div class="contact-value">Ежедневно 8:00 — 22:00</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">Хвойный лес</span>
+      <span class="footer-copy">© 2026 Хвойный лес. Все права защищены.</span>
+    </div>
+  </footer>
+ 
+  <script>
+    // Cursor
+    const cursor = document.getElementById('cursor');
+    const ring = document.getElementById('cursor-ring');
+    let mx = 0, my = 0, rx = 0, ry = 0;
+    document.addEventListener('mousemove', e => {
+      mx = e.clientX; my = e.clientY;
+      cursor.style.left = mx + 'px';
+      cursor.style.top = my + 'px';
+    });
+    function animateRing() {
+      rx += (mx - rx) * 0.1;
+      ry += (my - ry) * 0.1;
+      ring.style.left = rx + 'px';
+      ring.style.top = ry + 'px';
+      requestAnimationFrame(animateRing);
+    }
+    animateRing();
+ 
+    // Navbar scroll
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+    });
+ 
+    // Reveal on scroll
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add('visible'), i * 100);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    reveals.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
